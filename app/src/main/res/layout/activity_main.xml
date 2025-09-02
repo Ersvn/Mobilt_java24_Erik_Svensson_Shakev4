@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="16dp"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <ToggleButton
+        android:id="@+id/toggleSensor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textOff="Sensor: Linear Acceleration"
+        android:textOn="Sensor: Gyroscope" />
+
+    <Switch
+        android:id="@+id/switchOn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Smooth ON"
+        android:checked="false" />
+
+    <TextView
+        android:id="@+id/txtThreshold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Threshold: 8.0" />
+
+    <SeekBar
+        android:id="@+id/seekThreshold"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/txtAccel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Linear Accel" />
+
+    <TextView
+        android:id="@+id/txtGyro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gyroscope" />
+
+    <Button
+        android:id="@+id/btnColor"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Motion-sensitive button" />
+</LinearLayout>
